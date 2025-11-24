@@ -1,0 +1,21 @@
+name,description,category,cpu_time,gpu_time,speedup,winner
+IO,Io,Exceptions,0.231,45.811,0.005042457051799786,CPU
+bitwise_operations,Bitwise Operations,Exceptions,0.172,13.233,0.012997808509030453,CPU
+branch_conditions,Branch Conditions,Exceptions,0.575,12.569,0.04574747394383005,CPU
+dynamic_memory_allocation,Dynamic Memory Allocation,Exceptions,0.125,26.932,0.004641318877172137,CPU
+irregular_memory_access,Irregular Memory Access,Exceptions,0.412,43.347,0.009504694673218446,CPU
+recursive_fibonacci,Recursive Fibonacci,Exceptions,2.012,34.86,0.05771658060814688,CPU
+sequential_dependent_operations,Sequential Dependent Operations,Exceptions,0.31,40.443,0.00766510891872512,CPU
+small_matrix,Small Matrix,Exceptions,4.306,32.142,0.13396801692489577,CPU
+sparse_matrix_operations,Sparse Matrix Operations,Exceptions,1.978,11.304,0.17498230714791224,CPU
+string_processing,String Processing,Exceptions,0.21,35.196,0.0059665871121718375,CPU
+FFT,Fft,Standard,20.749,0.054,384.2407407407407,GPU
+heat_equation,Heat Equation,Standard,230.355,0.373,617.573726541555,GPU
+image_convolution,Image Convolution,Standard,2.119,0.019,111.5263157894737,GPU
+mandelbrot_set,Mandelbrot Set,Standard,3.895,0.13,29.96153846153846,GPU
+matrix_multiplication,Matrix Multiplication,Standard,0.228,0.007,32.57142857142857,GPU
+monte_carlo_pi_estimation,Monte Carlo Pi Estimation,Standard,0.27,0.1,2.7,GPU
+n_body_simplified,N Body Simplified,Standard,18.006,0.41,43.91707317073171,GPU
+particle_system,Particle System,Standard,0.813,0.389,2.0899742930591256,GPU
+sum_reduction,Sum Reduction,Standard,0.062,0.085,0.7294117647058823,CPU
+vector_addition,Vector Addition,Standard,0.198,0.013,15.230769230769232,GPU
